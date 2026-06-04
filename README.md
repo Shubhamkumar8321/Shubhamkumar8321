@@ -16,7 +16,7 @@
 name: Shubham Kumar
 location: India
 education: B.Tech — Computer Science & Engineering (CGPA: 8.10)
-current_role: Web Developer & CRM Specialist @ Web Specia
+current_role: Web Developer & CRM Specialist @ Webspecia
 experience: 2+ years
 open_to: Remote & On-site Opportunities
 
