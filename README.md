@@ -1,8 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1A56A8&height=200&section=header&text=Shubham%20Kumar&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20CRM%20%26%20Automation%20Specialist&descAlignY=55&descSize=18" width="100%"/>
-
-</div>
 
 <div align="center">
 
@@ -126,14 +121,11 @@ fun_fact: "Built 30+ live production websites across healthcare & B2B domains"
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shubhamkumar8321&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Shubhamkumar8321&theme=tokyonight&hide_border=true)
 
 </div>
 
 <div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhamkumar8321&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
